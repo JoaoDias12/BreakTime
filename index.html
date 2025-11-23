@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Break Time - Seleção de Horário</title>
+    <link rel="stylesheet/less" type="text/css" href="style.less">
+    <link rel="icon" href="icon.png">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Break Time</h1>
+            <div class="date-info" id="current-date">Carregando data...</div>
+        </header>
+        
+        <section class="user-section">
+            <h2>Identifique-se</h2>
+            <div class="input-group">
+                <input type="text" id="user-name" placeholder="Digite seu nome">
+                <button id="save-name">Salvar Nome</button>
+            </div>
+        </section>
+        
+        <section class="schedule-section">
+            <h2>Selecione seu horário de break</h2>
+            <p></p>
+            
+            <div class="time-slots" id="time-slots">
+            </div>
+        </section>
+        
+        <footer>
+            <p>Aplicativo de seleção de horários de break - Reset diário às 00:00</p>
+        </footer>
+    </div>
+    <script src="less.js"></script>   
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-database-compat.js"></script>
+
+    <script src="main.js"></script>
+</body>
+</html>
